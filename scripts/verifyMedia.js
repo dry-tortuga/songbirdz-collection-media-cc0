@@ -73,7 +73,7 @@ const COLLECTIONS_TO_VERIFY = [
 		// Load the merkle tree
 
 		const merkleTree = StandardMerkleTree.load(
-			JSON.parse(fs.readFileSync(`./${collection.name}/tree.json`, "utf8")),
+			JSON.parse(fs.readFileSync(`../${collection.name}/tree.json`, "utf8")),
 		);
 
 		console.log("Merkle Root:", merkleTree.root);
@@ -86,7 +86,7 @@ const COLLECTIONS_TO_VERIFY = [
 
 		// Load the species names for the collection
 		const speciesNames = fs
-			.readFileSync(`./${collection.name}/key.txt`, "utf8")
+			.readFileSync(`../${collection.name}/key.txt`, "utf8")
 			.split(/\r?\n/);
 
 		for (let j = 0; j < COLLECTION_SIZE; j++) {
@@ -98,12 +98,12 @@ const COLLECTIONS_TO_VERIFY = [
 
 			// Load the audio file for the bird
 			const audioFile = fs.readFileSync(
-				`./${collection.name}/audio/${birdId}.mp3`,
+				`../${collection.name}/audio/${birdId}.mp3`,
 			);
 
 			// Load the image file for the bird
 			const imageFile = fs.readFileSync(
-				`./${collection.name}/images-hidden/${birdId}.jpg`,
+				`../${collection.name}/images-hidden/${birdId}.jpg`,
 			);
 
 			// Generate hash values for the species name, audio file, and image file
