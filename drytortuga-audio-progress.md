@@ -11,6 +11,7 @@ Tracks drytortuga recordings in [`audio-library/`](./audio-library) against the 
 | Metric | Progress |
 |:---|---:|
 | Birds with unique drytortuga recording | 🟡 **221 / 10,000** (2.21%) |
+| Birds with drytortuga recordings (including duplicates) | 🟡 **797 / 10,000** (7.97%) |
 | Species with at least one recording | 🟡 **70 / 800** (8.8%) |
 | Species complete | 🟢 **14** |
 | Species partial | 🟡 **56** |
