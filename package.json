@@ -15,6 +15,7 @@
   },
   "dependencies": {
     "@lighthouse-web3/sdk": "^0.3.7",
-    "ffmetadata": "^1.7.0"
+    "ffmetadata": "^1.7.0",
+    "node-id3": "^0.2.9"
   }
 }

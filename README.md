@@ -9,7 +9,7 @@ npm install
 
 2. Run the verify script:
 ```bash
-node verifyMedia.js
+node ./scripts/verifyMedia.js
 ```
 
 This will check that all media files match the merkle tree in the solidity contract on Base and report any discrepancies.
